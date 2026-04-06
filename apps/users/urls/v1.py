@@ -6,7 +6,6 @@ from apps.users.views import (
     LogoutAPIView,
     ProfileAPIView,
     PasswordResetRequestAPIView,
-    PasswordResetConfirmAPIView,
 )
 
 app_name = "users"
@@ -17,5 +16,4 @@ urlpatterns = [
     path('logout/', LogoutAPIView.as_view(), name='logout'),
     path('profile/', ProfileAPIView.as_view(), name='profile'),
     path('password-reset/', PasswordResetRequestAPIView.as_view(), name='password-reset'),
-    path('password-reset/confirm/', PasswordResetConfirmAPIView.as_view(), name='password-reset-confirm'),
 ]

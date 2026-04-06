@@ -1,21 +1,32 @@
 from rest_framework import serializers
 
+from apps.cars.models import Category, Car
+
 
 class CategorySerializer(serializers.ModelSerializer):
     """Serializes car categories."""
-    pass
+    class Meta:
+        model = Category
+        fields = "__all__"
 
 
 class CarListSerializer(serializers.ModelSerializer):
     """Lightweight serializer for car list views."""
-    pass
+    class Meta:
+        model = Car
+        fields = "__all__"
 
 
 class CarDetailSerializer(serializers.ModelSerializer):
     """Full serializer for car detail view."""
-    pass
+    class Meta:
+        model = Car
+        fields = "__all__"
+
 
 
 class CarCreateUpdateSerializer(serializers.ModelSerializer):
     """Validates input for car creation and update."""
-    pass
+    class Meta:
+        model = Car
+        fields = "__all__"
